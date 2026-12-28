@@ -1,0 +1,14 @@
+name: Build and create docker file
+on:
+  workflow_dispatch:
+
+jobs:
+  fistjob:
+    runs-on: macos-latest
+    steps:
+      - name: git checkout
+        uses: actions/checkout@v7
+      - name: build
+        run: mvn clean install
+      - name: test
+        run: mvn test
