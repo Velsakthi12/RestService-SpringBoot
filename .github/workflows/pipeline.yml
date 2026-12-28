@@ -1,6 +1,8 @@
 name: Build and create docker file
 on:
-  workflow_dispatch:
+  push:
+    branches:
+      - main
 
 jobs:
   fistjob:
