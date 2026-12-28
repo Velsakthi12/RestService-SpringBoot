@@ -8,7 +8,7 @@ jobs:
   fistjob:
     runs-on: macos-latest
     steps:
-      - name: git checkout
+      - name: git checkout from repo
         uses: actions/checkout@v7
       - name: build
         run: mvn clean install
