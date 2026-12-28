@@ -9,6 +9,6 @@ public class SampleController {
 
     @GetMapping("/getMessage")
     public String getMessage() {
-        return "Welcome ";
+        return "Welcome";
     }
 }
